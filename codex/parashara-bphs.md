@@ -22,3 +22,12 @@ Rule from the translator's notes: every yoga result depends on the strength and 
 - Gajakesari holds: exalted Jupiter is 4th from the Moon, conjunct Mercury, ~24 deg from the Sun (not combust).
 - No Kemadruma: Mars sits in a kendra (4th) from lagna.
 - No Sunapha/Anapha (only Rahu in the 2nd from Moon). No Amala.
+
+## Part 2 - Yogakaraka rules by lagna (ch.34, Santhanam ed.)
+Planets get their nature from the houses they rule, per lagna. This edition covers chapters 1-44 only (volume 1); the dasha chapters are in volume 2, not yet fetched.
+- Scorpio lagna: Venus, Mercury and Saturn act as malefics. Jupiter and Moon are auspicious. Sun (10th lord) and Moon (9th lord) are the yogakarakas. Mars is neutral, because its lagna lordship outweighs its 6th-house lordship. Commentary: Saturn can still help in the 5th or 9th.
+- Rahu and Ketu own no sign in this tradition. Their results come from the lords they join and the houses they sit in.
+
+## Check on the user's chart (Scorpio lagna) using ch.34
+- Sun (10th lord) and Jupiter (2nd and 5th lord) share the 9th with Mercury: a strong combination of career lord with a wealth and intellect lord in the house of fortune.
+- Moon (9th lord, yogakaraka) sits in the 6th, which weakens its results. Venus (7th lord) and Saturn are both malefic for this lagna and share the 8th, so relationship and support themes come through effort and delay, not ease.

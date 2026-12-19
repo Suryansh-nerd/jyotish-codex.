@@ -13,4 +13,4 @@ Goal: build a codex of Vedic astrology knowledge from free archive.org books and
 One file per book or topic: rules, source id and edition, chapter refs. Write in stages; start with Parashara.
 ## Status
 Done: Jaimini Sutras read in full; BPHS ch.24 sampled. Next: Parashara digest, then Brihat Jataka, Saravali, Phaladeepika, Prasna Marga, Tajika, KP.
-Update: codex/parashara-bphs.md part 1 written (ch.24 lords, ch.36-38 yogas). Repo is private; chart is in data/chart.md.
+Update: codex/parashara-bphs.md parts 1-2 done (vol.1 ch.24, 34, 36-38). Vol.2 (dashas) not fetched yet. Next: Brihat Jataka.
