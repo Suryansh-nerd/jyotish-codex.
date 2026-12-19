@@ -1,2 +1,4 @@
 # Codex index
-(empty) - add one digest per book: parashara.md, jaimini.md, brihat-jataka.md, ...
+Each file is a digest of one book, written from its archive.org OCR text. Read the coverage statement at the top of each file first: no book was read in full.
+Caution: "differs from BPHS" comparisons written by helper agents may come partly from memory and are marked as such. Verify against parashara-bphs-full.md before relying on them.
+Files: parashara-bphs.md, parashara-bphs-full.md, BrihatJataka..., KalyanaVarmasSaravali..., JatakaParijata..., HoraSara..., uttara-kalamritam.md (kupdf copy is an identical text).
